@@ -2,9 +2,7 @@
 <p align="left">
   	🎎 Prefer to communicate in DEUTSCH, ENGLISH <br>
 	🖥️💻 Interested in linguistics, software development, operation systems and information security.<br>
-	⚒🛠⚙️ Python: Selenium, Flask, Django, Pygame<br>
-	⚒🛠⚙️ Ruby: Ruby on Rails<br>
-	⚒🛠⚙️ Go<br>   
+	⚒🛠⚙️ Python<br>  
 	⚒🛠⚙️ 1C<br>   
 	⚒🛠⚙️ SAP<br>  
 	
