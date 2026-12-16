@@ -1,4 +1,4 @@
-<h2 align="center">👋 Hi, I’m @Selge</h2>
+<h2 align="center"> 🖥️ HRM/Payroll Systems Developer & Administrator </h2>
 <p align="left">
   	🎎 Prefer to communicate in DEUTSCH, ENGLISH <br>
 	🖥️💻 Interested in linguistics, software development, operation systems and information security.<br>
