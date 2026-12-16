@@ -1,6 +1,6 @@
 <h2 align="center"> 🖥️ HRM/Payroll Systems Developer & Administrator </h2>
 <p align="left">
-  	🎎 Prefer to communicate in DEUTSCH :de: :at: :ch: :li: :lu:, ENGLISH <br>
+  	🎎 Prefer to communicate in DEUTSCH, ENGLISH <br>
 	🖥️💻 Interested in linguistics, HRM/Payroll and operation systems <br>
 	⚒🛠⚙️ Python<br>  
 	⚒🛠⚙️ 1C<br>   
