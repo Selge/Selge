@@ -3,7 +3,7 @@
   	🎎 Prefer to communicate in DEUTSCH, ENGLISH <br>
 	🖥️💻 Interested in linguistics, HRM/Payroll and operation systems <br>
 	⚒🛠⚙️ Python<br>  
-	⚒🛠⚙️ 1C<br>   
+	⚒🛠⚙️ 1C Enterprise<br>   
 	⚒🛠⚙️ SAP<br>  
 	
 
