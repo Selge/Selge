@@ -9,7 +9,6 @@
 	⛏️ Python<br>  
 	⛏️ 1C Enterprise<br>
 	⛏️ COBOL<br>
-	⛏️ SAP<br> 
 <p>
 <h2 align="center"> 🏆 Key achievements </h2>
 <p align="justify">
