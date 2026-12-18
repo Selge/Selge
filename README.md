@@ -11,7 +11,7 @@
 	⛏️ COBOL<br>
 <p>
 <h2 align="center"> 🏆 Key achievements </h2>
-<p align="justify">
+<p align="left">
 	📀💿 Was solely responsible for administering, operating, updating, and upgrading HR, payroll, and accounting data systems and related databases. <br>
 	<br>
   	📀💿 Solely developed, designed, implemented, and provided ongoing support for an electronic document management system for a large enterprise, aligned with its organizational and management structure, business objectives, and specific needs and requirements. <br>
@@ -19,7 +19,7 @@
 	📀💿 Developed and maintained a simple ship crew member record-keeping system for the documents and certificates they hold and their expiration dates. <br>
 <p>
 <h2 align="center"> 🗜️ Basic skills </h2>
-<p align="justify">
+<p align="left">
   	⌨️ Design, configure, and further develop HRM and payroll information systems (e.g., 1С Enterprise, time and absence management) and their user interfaces in line with business requirements. <br>
 	<br>
 	⌨️ Administrating, operating, updating, and upgrading HR, payroll, and accounting data systems and related databases. 
