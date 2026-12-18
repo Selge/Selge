@@ -12,6 +12,8 @@
 <p>
 <h2 align="center"> 🏆 Key achievements </h2>
 <p align="justify">
+	📀💿 Was solely responsible for administering, operating, updating, and upgrading HR, payroll, and accounting data systems and related databases. <br>
+	<br>
   	📀💿 Solely developed, designed, implemented, and provided ongoing support for an electronic document management system for a large enterprise, aligned with its organizational and management structure, business objectives, and specific needs and requirements. <br>
 	<br>
 	📀💿 Developed and maintained a simple ship crew member record-keeping system for the documents and certificates they hold and their expiration dates. <br>
@@ -22,7 +24,12 @@
 	<br>
 	⌨️ Build and maintain prescribed and custom printing forms, reports, evaluations, and extracts for HR, accounting, official institutions, controlling, and auditors. <br>
 	<br>
-	⌨️ Administrating, operating, updating, and upgrading HR, payroll, and accounting data systems and related databases. <br>
+	⌨️  Maintain interfaces between payroll systems and upstream/downstream applications (time recording, personnel administration, finance/ERP, banking). <br>
+	<br>
+	⌨️ Administrating, operating, updating, and upgrading HR, payroll, and accounting data systems and related databases. 
+<br>
+	<br>
+	⌨️  Operating employee data systems (1C Enterprise, SAP SuccessFactors). <br>
 <p>
 <!---
 Selge/Selge is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
