@@ -6,7 +6,7 @@
 	⚒🛠⚙️ 1C Enterprise<br>   
 	⚒🛠⚙️ SAP<br> 
 <p>
-<h3 align="center"> 🏆 Key achievements </h3>
+<h2 align="center"> 🏆 Key achievements </h2>
 <p align="justify">
   	💽 Solely developed, designed, implemented, and provided ongoing support for an electronic document management system for a large enterprise, aligned with its organizational and management structure, business objectives, and specific needs and requirements 🏣 <br>
 	<br>
