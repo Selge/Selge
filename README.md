@@ -22,14 +22,15 @@
 <p align="justify">
   	⌨️ Design, configure, and further develop HRM and payroll information systems (e.g., 1С Enterprise, time and absence management) and their user interfaces in line with business requirements. <br>
 	<br>
+	⌨️ Administrating, operating, updating, and upgrading HR, payroll, and accounting data systems and related databases. 
+	<br>
+	<br>
+	⌨️  Operating employee data systems (1C Enterprise, SAP SuccessFactors). <br>
+	<br>
 	⌨️ Build and maintain prescribed and custom printing forms, reports, evaluations, and extracts for HR, accounting, official institutions, controlling, and auditors. <br>
 	<br>
 	⌨️  Maintain interfaces between payroll systems and upstream/downstream applications (time recording, personnel administration, finance/ERP, banking). <br>
 	<br>
-	⌨️ Administrating, operating, updating, and upgrading HR, payroll, and accounting data systems and related databases. 
-<br>
-	<br>
-	⌨️  Operating employee data systems (1C Enterprise, SAP SuccessFactors). <br>
 <p>
 <!---
 Selge/Selge is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
