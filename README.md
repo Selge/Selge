@@ -1,6 +1,6 @@
 <h2 align="center"> 🖥️ HRM/Payroll and Accounting Systems Developer & Administrator  </h2>
 <p align="left">
-  	📩 DEUTSCH, ENGLISH <br>
+  	<h3 align="left"> 📩 DEUTSCH, ENGLISH </h3>
 	<h3 align="left">🖥️💻 Interested in: </h3>
 	🗃️ Linguistics <br>
 	💼 HRM/Payroll/Accounting systems<br>
