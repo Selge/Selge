@@ -8,7 +8,7 @@
 <p>
 <h3 align="center"> 🏆 Key achievements </h3>
 <p align="justify">
-  	💽 Solely developed, designed, implemented, and provided ongoing support for an electronic document management system for a large enterprise, aligned with its organizational and management structure, business objectives, specific business needs and requirements 🏣 <br>
+  	💽 Solely developed, designed, implemented, and provided ongoing support for an electronic document management system for a large enterprise, aligned with its organizational and management structure, business objectives, and specific business needs and requirements 🏣 <br>
 	<br>
 	💽 Developed and maintained a simple ship crew member record-keeping system for the documents and certificates they hold and their expiration dates ⚓️ <br>
 <p>
